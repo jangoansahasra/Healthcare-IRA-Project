@@ -294,6 +294,21 @@ XGBoost performed best for both national children and national adult cases.
 
 ---
 
+## Interactive Dashboard
+
+As part of this project, an interactive Tableau dashboard was built for epidemiological surveillance of Acute Respiratory Infections (ARI) in Peru. It features a spatial map of case/hospitalization/death rates by department, a bar chart comparing all departments side by side, and a time series showing trends from 2000–2023. The dashboard includes controls to switch between measures (Neumonias, Hospitalizados, and Defunciones, for both under-5 and 60+ age groups), toggle the display mode (absolute counts vs. rate per 1k/100k), drill down from department to province to district, filter by date range, and zoom into a specific region.
+
+📄 [View dashboard snapshot as of July 2026 (PDF)](docs/Dashboard.pdf)
+
+This dashboard was built in collaboration with project sponsor Gopichandh Danala, who continues to maintain and expand it with additional measures.
+
+## Live link
+
+🔗 [View the live, up-to-date dashboard on Tableau Public](https://public.tableau.com/app/profile/gopichandh.danala/viz/IRADashboard-Peru/Dashboard)
+
+---
+
+
 ## Project Structure
 
 ```text
