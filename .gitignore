@@ -6,9 +6,6 @@ __pycache__/
 .env
 venv/
 
-data/raw/
-data/external/
-outputs/
-
 *.zip
+!data/raw/iras_updated.csv.zip
 *.log
