@@ -417,8 +417,11 @@ Main Python libraries used:
 - Confidence intervals communicate uncertainty around future projections.
 
 ---
+## Acknowledgments
 
-## Authors
+This research was supported by a joint OU–UNSA (University of Oklahoma - Universidad Nacional de San Agustín) funding collaboration, in partnership with the Data Institute for Societal Challenges (DISC).
+
+## Author
 
 Lakshmi Sahasra Jangoan  
 
